@@ -1,6 +1,6 @@
 import random
 
-# ===== INICIO DO JOGO =====
+
 
 print("=== O DESPERTAR DE KAEL ===")
 
@@ -14,7 +14,7 @@ xp = 0
 nivel = 1
 inventario = []
 
-# ===== LOOP PRINCIPAL =====
+
 
 while vida > 0:
 
@@ -35,12 +35,12 @@ while vida > 0:
 
     escolha = input("> ")
 
-    # ===== EXPLORAR =====
+
     if escolha == "1":
 
         evento = random.randint(1, 4)
 
-        # INIMIGO
+
         if evento == 1:
 
             print("\n⚔ Um inimigo apareceu!")
@@ -71,7 +71,7 @@ while vida > 0:
                         ouro += ganho_ouro
                         xp += 50
 
-                        # subir nível
+                       
                         if xp >= 100:
 
                             nivel += 1
@@ -95,7 +95,7 @@ while vida > 0:
                     print("Você fugiu!")
                     break
 
-        # TESOURO
+    
         elif evento == 2:
 
             ganho = random.randint(10, 30)
